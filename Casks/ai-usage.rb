@@ -1,6 +1,6 @@
 cask "ai-usage" do
-    version "1.4"
-    sha256 "1a2d97d98ef7212b264e72d343f3c653b3956e8c2731b63bd9eb7f6e1523ec4c"
+    version "1.5"
+    sha256 "1f8d59d30b3ff478c1644530cf2e300b066b713a4934553302b90b3582311c87"
     url "https://github.com/13awan/homebrew-aiusage/raw/main/releases/download/v#{version}/AI.Usage.zip"
     name "AI Usage"
     desc "Cursor AI Usage"
